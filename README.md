@@ -63,8 +63,4 @@ npm run dev
 - **Frosted Glass**: Used `backdrop-blur-md` and low-opacity backgrounds to create depth.
 - **Typography**: Clean, bold headings with spacious layouts.
 - **Micro-interactions**: Subtle scale and shadow effects on hover using Framer Motion.
-
-- **Database Integration**: Adding MongoDB or PostgreSQL for persistent storage.
-- **Authentication**: JWT-based login for managing items.
-- **Real-time Updates**: Socket.io integration for instant dashboard updates.
 - **Advanced Filtering**: Date ranges and multi-category selection.
